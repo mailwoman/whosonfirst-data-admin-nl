@@ -1,0 +1,79 @@
+{
+  "id": 9895094956,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"4.81908,52.68423,4.81908,52.68423",
+    "geom:latitude":52.68423,
+    "geom:longitude":4.81908,
+    "gn:population":88786,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12494997 (Dijk en Waard): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12494997"
+        },
+        {
+            "citation":"GeoNames division 12494997 (Dijk en Waard): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12494997"
+        },
+        {
+            "citation":"GeoNames division 12494997 (Dijk en Waard): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12494997"
+        },
+        {
+            "citation":"GeoNames division 12494997 (Dijk en Waard): a level 2 division under GeoNames division 2749879 (Provincie Noord-Holland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12494997"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Dijk en Waard"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687053,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12494997
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"cc4c7407f47a6bc2068a48f9f94cd521",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094956,
+            "region_id":85687053
+        }
+    ],
+    "wof:id":9895094956,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Dijk en Waard",
+    "wof:parent_id":85687053,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    4.81908,
+    52.68423,
+    4.81908,
+    52.68423
+],
+  "geometry": {"coordinates":[4.81908,52.68423],"type":"Point"}
+}

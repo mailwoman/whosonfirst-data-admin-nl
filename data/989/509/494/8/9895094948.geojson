@@ -1,0 +1,78 @@
+{
+  "id": 9895094948,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"6.3,53.2,6.3,53.2",
+    "geom:latitude":53.2,
+    "geom:longitude":6.3,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2744721 (Westerkwartier): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2744721"
+        },
+        {
+            "citation":"GeoNames division 2744721 (Westerkwartier): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2744721"
+        },
+        {
+            "citation":"GeoNames division 2744721 (Westerkwartier): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2744721"
+        },
+        {
+            "citation":"GeoNames division 2744721 (Westerkwartier): a level 2 division under GeoNames division 2755249 (Provincie Groningen).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2744721"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Westerkwartier"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687059,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2744721
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"6c6a28d4242475c13b77b8f47e91cfb1",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094948,
+            "region_id":85687059
+        }
+    ],
+    "wof:id":9895094948,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Westerkwartier",
+    "wof:parent_id":85687059,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    6.3,
+    53.2,
+    6.3,
+    53.2
+],
+  "geometry": {"coordinates":[6.3,53.2],"type":"Point"}
+}

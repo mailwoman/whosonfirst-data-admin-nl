@@ -1,0 +1,79 @@
+{
+  "id": 9895094951,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"5.50793,53.18947,5.50793,53.18947",
+    "geom:latitude":53.18947,
+    "geom:longitude":5.50793,
+    "gn:population":46112,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12022123 (Waadhoeke): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12022123"
+        },
+        {
+            "citation":"GeoNames division 12022123 (Waadhoeke): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12022123"
+        },
+        {
+            "citation":"GeoNames division 12022123 (Waadhoeke): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12022123"
+        },
+        {
+            "citation":"GeoNames division 12022123 (Waadhoeke): a level 2 division under GeoNames division 2755812 (Provincie Friesland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12022123"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Waadhoeke"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687055,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12022123
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"ac2450da5ca899dec2dbd0cf9b044e72",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094951,
+            "region_id":85687055
+        }
+    ],
+    "wof:id":9895094951,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Waadhoeke",
+    "wof:parent_id":85687055,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    5.50793,
+    53.18947,
+    5.50793,
+    53.18947
+],
+  "geometry": {"coordinates":[5.50793,53.18947],"type":"Point"}
+}
