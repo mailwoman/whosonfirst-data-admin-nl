@@ -1,0 +1,78 @@
+{
+  "id": 9895094953,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"4.94592,51.76564,4.94592,51.76564",
+    "geom:latitude":51.76564,
+    "geom:longitude":4.94592,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12022128 (Altena): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12022128"
+        },
+        {
+            "citation":"GeoNames division 12022128 (Altena): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12022128"
+        },
+        {
+            "citation":"GeoNames division 12022128 (Altena): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12022128"
+        },
+        {
+            "citation":"GeoNames division 12022128 (Altena): a level 2 division under GeoNames division 2749990 (Provincie Noord-Brabant).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12022128"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Altena"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687035,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12022128
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"0edccdba5c60742c2e729c57c0e14da3",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094953,
+            "region_id":85687035
+        }
+    ],
+    "wof:id":9895094953,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Altena",
+    "wof:parent_id":85687035,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    4.94592,
+    51.76564,
+    4.94592,
+    51.76564
+],
+  "geometry": {"coordinates":[4.94592,51.76564],"type":"Point"}
+}

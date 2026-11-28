@@ -1,0 +1,78 @@
+{
+  "id": 9895094952,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"6.52876,53.37587,6.52876,53.37587",
+    "geom:latitude":53.37587,
+    "geom:longitude":6.52876,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12022126 (Het Hogeland): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12022126"
+        },
+        {
+            "citation":"GeoNames division 12022126 (Het Hogeland): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12022126"
+        },
+        {
+            "citation":"GeoNames division 12022126 (Het Hogeland): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12022126"
+        },
+        {
+            "citation":"GeoNames division 12022126 (Het Hogeland): a level 2 division under GeoNames division 2755249 (Provincie Groningen).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12022126"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Het Hogeland"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687059,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12022126
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"730c134eb7792b28a15d10ca86e924dc",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094952,
+            "region_id":85687059
+        }
+    ],
+    "wof:id":9895094952,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Het Hogeland",
+    "wof:parent_id":85687059,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    6.52876,
+    53.37587,
+    6.52876,
+    53.37587
+],
+  "geometry": {"coordinates":[6.52876,53.37587],"type":"Point"}
+}

@@ -1,0 +1,79 @@
+{
+  "id": 9895094955,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"6.8697,53.3307,6.8697,53.3307",
+    "geom:latitude":53.3307,
+    "geom:longitude":6.8697,
+    "gn:population":45609,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12253550 (Eemsdelta): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12253550"
+        },
+        {
+            "citation":"GeoNames division 12253550 (Eemsdelta): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12253550"
+        },
+        {
+            "citation":"GeoNames division 12253550 (Eemsdelta): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12253550"
+        },
+        {
+            "citation":"GeoNames division 12253550 (Eemsdelta): a level 2 division under GeoNames division 2755249 (Provincie Groningen).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12253550"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Eemsdelta"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687059,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12253550
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"874d70848afd61f8279d86a9554ed8f2",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094955,
+            "region_id":85687059
+        }
+    ],
+    "wof:id":9895094955,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Eemsdelta",
+    "wof:parent_id":85687059,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    6.8697,
+    53.3307,
+    6.8697,
+    53.3307
+],
+  "geometry": {"coordinates":[6.8697,53.3307],"type":"Point"}
+}

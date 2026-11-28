@@ -1,0 +1,78 @@
+{
+  "id": 9895094949,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"4.48333,51.76667,4.48333,51.76667",
+    "geom:latitude":51.76667,
+    "geom:longitude":4.48333,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 2754014 (Hoeksche Waard): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/2754014"
+        },
+        {
+            "citation":"GeoNames division 2754014 (Hoeksche Waard): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/2754014"
+        },
+        {
+            "citation":"GeoNames division 2754014 (Hoeksche Waard): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2754014"
+        },
+        {
+            "citation":"GeoNames division 2754014 (Hoeksche Waard): a level 2 division under GeoNames division 2743698 (Provincie Zuid-Holland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/2754014"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Hoeksche Waard"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687041,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2754014
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"0dad6534e2555ca18b2f344bac5f3d53",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094949,
+            "region_id":85687041
+        }
+    ],
+    "wof:id":9895094949,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Hoeksche Waard",
+    "wof:parent_id":85687041,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    4.48333,
+    51.76667,
+    4.48333,
+    51.76667
+],
+  "geometry": {"coordinates":[4.48333,51.76667],"type":"Point"}
+}

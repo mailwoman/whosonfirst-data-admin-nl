@@ -1,0 +1,79 @@
+{
+  "id": 9895094957,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"4.11512,51.87738,4.11512,51.87738",
+    "geom:latitude":51.87738,
+    "geom:longitude":4.11512,
+    "gn:population":73873,
+    "iso:country":"NL",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 13192441 (Voorne aan Zee): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/13192441"
+        },
+        {
+            "citation":"GeoNames division 13192441 (Voorne aan Zee): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/13192441"
+        },
+        {
+            "citation":"GeoNames division 13192441 (Voorne aan Zee): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13192441"
+        },
+        {
+            "citation":"GeoNames division 13192441 (Voorne aan Zee): a level 2 division under GeoNames division 2743698 (Provincie Zuid-Holland).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/13192441"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Voorne aan Zee"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633337,
+        85687041,
+        102191581,
+        136253051
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":13192441
+    },
+    "wof:country":"NL",
+    "wof:geomhash":"2524c81b67a05e887722c25fb29d1be9",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633337,
+            "empire_id":136253051,
+            "localadmin_id":9895094957,
+            "region_id":85687041
+        }
+    ],
+    "wof:id":9895094957,
+    "wof:lastmodified":1795895693,
+    "wof:name":"Voorne aan Zee",
+    "wof:parent_id":85687041,
+    "wof:placetype":"localadmin",
+    "wof:repo":"whosonfirst-data-admin-nl",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    4.11512,
+    51.87738,
+    4.11512,
+    51.87738
+],
+  "geometry": {"coordinates":[4.11512,51.87738],"type":"Point"}
+}
