@@ -40,12 +40,12 @@
     "src:geom":"cbsnl",
     "src:lbl_centroid":"mapshaper",
     "wof:belongsto":[
-        85687053,
-        102191581,
-        404474075,
         85633337,
+        85687053,
         101754815,
-        136253051
+        102191581,
+        136253051,
+        9895094956
     ],
     "wof:breaches":[],
     "wof:concordances":{},
@@ -56,14 +56,14 @@
             "continent_id":102191581,
             "country_id":85633337,
             "empire_id":136253051,
-            "localadmin_id":404474075,
+            "localadmin_id":9895094956,
             "locality_id":101754815,
             "macrohood_id":1158823299,
             "region_id":85687053
         }
     ],
     "wof:id":1158823299,
-    "wof:lastmodified":1566660414,
+    "wof:lastmodified":1795925384,
     "wof:name":"Bedrijventerrein",
     "wof:parent_id":101754815,
     "wof:placetype":"macrohood",

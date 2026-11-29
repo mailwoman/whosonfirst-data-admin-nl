@@ -42,11 +42,11 @@
     "src:geom":"geonames",
     "src:population":"geonames",
     "wof:belongsto":[
+        85633337,
         85687035,
         102191581,
-        404474457,
-        85633337,
-        136253051
+        136253051,
+        9895094953
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -59,15 +59,15 @@
             "continent_id":102191581,
             "country_id":85633337,
             "empire_id":136253051,
-            "localadmin_id":404474457,
+            "localadmin_id":9895094953,
             "locality_id":1292993309,
             "region_id":85687035
         }
     ],
     "wof:id":1292993309,
-    "wof:lastmodified":1566657420,
+    "wof:lastmodified":1795925384,
     "wof:name":"Oudendijk",
-    "wof:parent_id":404474457,
+    "wof:parent_id":9895094953,
     "wof:placetype":"locality",
     "wof:population":415,
     "wof:population_rank":2,

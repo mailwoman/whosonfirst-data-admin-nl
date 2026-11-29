@@ -86,11 +86,11 @@
     "src:lbl_centroid":"mz",
     "src:population":"geonames",
     "wof:belongsto":[
+        85633337,
         85687035,
         102191581,
-        404474345,
-        85633337,
-        136253051
+        136253051,
+        9895094953
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -105,15 +105,15 @@
             "continent_id":102191581,
             "country_id":85633337,
             "empire_id":136253051,
-            "localadmin_id":404474345,
+            "localadmin_id":9895094953,
             "locality_id":1158801547,
             "region_id":85687035
         }
     ],
     "wof:id":1158801547,
-    "wof:lastmodified":1706240542,
+    "wof:lastmodified":1795925384,
     "wof:name":"Babylonienbroek",
-    "wof:parent_id":404474345,
+    "wof:parent_id":9895094953,
     "wof:placetype":"locality",
     "wof:population":335,
     "wof:population_rank":2,

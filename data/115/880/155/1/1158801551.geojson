@@ -31,11 +31,11 @@
     "src:geom":"mz",
     "src:lbl_centroid":"mz",
     "wof:belongsto":[
+        85633337,
         85687035,
         102191581,
-        404474457,
-        85633337,
-        136253051
+        136253051,
+        9895094953
     ],
     "wof:breaches":[],
     "wof:concordances":{},
@@ -46,15 +46,15 @@
             "continent_id":102191581,
             "country_id":85633337,
             "empire_id":136253051,
-            "localadmin_id":404474457,
+            "localadmin_id":9895094953,
             "locality_id":1158801551,
             "region_id":85687035
         }
     ],
     "wof:id":1158801551,
-    "wof:lastmodified":1566658985,
+    "wof:lastmodified":1795925384,
     "wof:name":"Waardhuizen",
-    "wof:parent_id":404474457,
+    "wof:parent_id":9895094953,
     "wof:placetype":"locality",
     "wof:repo":"whosonfirst-data-admin-nl",
     "wof:superseded_by":[],

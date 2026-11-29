@@ -181,11 +181,11 @@
     "src:population":"geonames",
     "wd:wordcount":232,
     "wof:belongsto":[
+        85633337,
         85687035,
         102191581,
-        404474457,
-        85633337,
-        136253051
+        136253051,
+        9895094953
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -208,7 +208,7 @@
             "continent_id":102191581,
             "country_id":85633337,
             "empire_id":136253051,
-            "localadmin_id":404474457,
+            "localadmin_id":9895094953,
             "locality_id":101809641,
             "region_id":85687035
         }
@@ -217,9 +217,9 @@
     "wof:lang":[
         "dut"
     ],
-    "wof:lastmodified":1690848759,
+    "wof:lastmodified":1795925384,
     "wof:name":"Woudrichem",
-    "wof:parent_id":404474457,
+    "wof:parent_id":9895094953,
     "wof:placetype":"locality",
     "wof:population":14208,
     "wof:population_rank":6,
