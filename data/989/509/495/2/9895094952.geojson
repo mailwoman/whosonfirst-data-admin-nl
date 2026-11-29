@@ -9,6 +9,19 @@
     "geom:bbox":"6.167432,53.249449,6.911785,53.576423",
     "geom:latitude":53.428198,
     "geom:longitude":6.538128,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1966",
+    "gn:asciiname":"Het Hogeland",
+    "gn:country_code":"NL",
+    "gn:dem":1,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12022126,
+    "gn:latitude":53.37587,
+    "gn:longitude":6.52876,
+    "gn:modification_date":"2019-01-19",
+    "gn:name":"Het Hogeland",
+    "gn:timezone":"Europe/Amsterdam",
     "iso:country":"NL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Kadaster, Bestuurlijke Gebieden (Rijks-, provincie- en gemeentegrenzen), the 2022 municipal boundaries, as geoBoundaries release NLD-ADM2-6326949 reproduces them. Feature 6326949B63985747686653. License: CC BY 4.0. The Nationaal Georegister record 208bc283-7c66-4ce7-8ad3-1cf3e8933fb5, read on 2026-11-29, states \"Naamsvermelding verplicht, Kadaster, Bestuurlijke Gebieden\" with a link to creativecommons.org/licenses/by/4.0.",
             "property":"geometry",
             "url":"https://nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/208bc283-7c66-4ce7-8ad3-1cf3e8933fb5"
+        },
+        {
+            "citation":"GeoNames row 12022126: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12022126"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094952,
-    "wof:lastmodified":1795925806,
+    "wof:lastmodified":1795933003,
     "wof:name":"Het Hogeland",
     "wof:parent_id":85687059,
     "wof:placetype":"localadmin",
