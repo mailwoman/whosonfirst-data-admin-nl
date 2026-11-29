@@ -172,11 +172,11 @@
     "src:population":"geonames",
     "wd:wordcount":1080,
     "wof:belongsto":[
+        85633337,
         85687035,
         102191581,
-        404474441,
-        85633337,
-        136253051
+        136253051,
+        9895094950
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -198,7 +198,7 @@
             "continent_id":102191581,
             "country_id":85633337,
             "empire_id":136253051,
-            "localadmin_id":404474441,
+            "localadmin_id":9895094950,
             "locality_id":101808329,
             "region_id":85687035
         }
@@ -207,9 +207,9 @@
     "wof:lang":[
         "dut"
     ],
-    "wof:lastmodified":1690848895,
+    "wof:lastmodified":1795925384,
     "wof:name":"Veghel",
-    "wof:parent_id":404474441,
+    "wof:parent_id":9895094950,
     "wof:placetype":"locality",
     "wof:population":25352,
     "wof:population_rank":7,
