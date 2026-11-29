@@ -9,7 +9,20 @@
     "geom:bbox":"4.728854,52.632678,4.899898,52.731347",
     "geom:latitude":52.682158,
     "geom:longitude":4.822345,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1980",
+    "gn:asciiname":"Dijk en Waard",
+    "gn:country_code":"NL",
+    "gn:dem":-2,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12494997,
+    "gn:latitude":52.68423,
+    "gn:longitude":4.81908,
+    "gn:modification_date":"2023-01-30",
+    "gn:name":"Dijk en Waard",
     "gn:population":88786,
+    "gn:timezone":"Europe/Amsterdam",
     "iso:country":"NL",
     "mailwoman:sources":[
         {
@@ -31,6 +44,11 @@
             "citation":"The union of the Who's On First localadmin records Heerhugowaard (404474075), Langedijk (404474093), which this unit was formed from. Wikidata, read on 2026-11-29: the item of each merged municipality states the municipalities it replaces (P1365). Altena and Dijk en Waard state their inception (P571). Meierijstad states none, and its three predecessors state their dissolution (P576) on 2016-12-31, so its date is the following day.",
             "property":"geometry",
             "url":"https://www.wikidata.org/wiki/Property:P1365"
+        },
+        {
+            "citation":"GeoNames row 12494997: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494997"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094956,
-    "wof:lastmodified":1795925384,
+    "wof:lastmodified":1795933003,
     "wof:name":"Dijk en Waard",
     "wof:parent_id":85687053,
     "wof:placetype":"localadmin",

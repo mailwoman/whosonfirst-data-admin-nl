@@ -9,6 +9,19 @@
     "geom:bbox":"4.213247,51.692473,4.631633,51.837046",
     "geom:latitude":51.764549,
     "geom:longitude":4.448691,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1963",
+    "gn:asciiname":"Hoeksche Waard",
+    "gn:country_code":"NL",
+    "gn:dem":0,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":2754014,
+    "gn:latitude":51.76667,
+    "gn:longitude":4.48333,
+    "gn:modification_date":"2019-01-20",
+    "gn:name":"Hoeksche Waard",
+    "gn:timezone":"Europe/Amsterdam",
     "iso:country":"NL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Kadaster, Bestuurlijke Gebieden (Rijks-, provincie- en gemeentegrenzen), the 2022 municipal boundaries, as geoBoundaries release NLD-ADM2-6326949 reproduces them. Feature 6326949B49925038629159. License: CC BY 4.0. The Nationaal Georegister record 208bc283-7c66-4ce7-8ad3-1cf3e8933fb5, read on 2026-11-29, states \"Naamsvermelding verplicht, Kadaster, Bestuurlijke Gebieden\" with a link to creativecommons.org/licenses/by/4.0.",
             "property":"geometry",
             "url":"https://nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/208bc283-7c66-4ce7-8ad3-1cf3e8933fb5"
+        },
+        {
+            "citation":"GeoNames row 2754014: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2754014"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094949,
-    "wof:lastmodified":1795925806,
+    "wof:lastmodified":1795933003,
     "wof:name":"Hoeksche Waard",
     "wof:parent_id":85687041,
     "wof:placetype":"localadmin",

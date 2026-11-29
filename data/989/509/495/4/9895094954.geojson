@@ -9,6 +9,19 @@
     "geom:bbox":"5.796555,50.880648,6.026893,50.988417",
     "geom:latitude":50.936733,
     "geom:longitude":5.897169,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"1954",
+    "gn:asciiname":"Beekdaelen",
+    "gn:country_code":"NL",
+    "gn:dem":86,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12022129,
+    "gn:latitude":50.93673,
+    "gn:longitude":5.89717,
+    "gn:modification_date":"2019-01-19",
+    "gn:name":"Beekdaelen",
+    "gn:timezone":"Europe/Amsterdam",
     "iso:country":"NL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"Kadaster, Bestuurlijke Gebieden (Rijks-, provincie- en gemeentegrenzen), the 2022 municipal boundaries, as geoBoundaries release NLD-ADM2-6326949 reproduces them. Feature 6326949B16660020709385. License: CC BY 4.0. The Nationaal Georegister record 208bc283-7c66-4ce7-8ad3-1cf3e8933fb5, read on 2026-11-29, states \"Naamsvermelding verplicht, Kadaster, Bestuurlijke Gebieden\" with a link to creativecommons.org/licenses/by/4.0.",
             "property":"geometry",
             "url":"https://nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/208bc283-7c66-4ce7-8ad3-1cf3e8933fb5"
+        },
+        {
+            "citation":"GeoNames row 12022129: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12022129"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094954,
-    "wof:lastmodified":1795925806,
+    "wof:lastmodified":1795933003,
     "wof:name":"Beekdaelen",
     "wof:parent_id":85687033,
     "wof:placetype":"localadmin",

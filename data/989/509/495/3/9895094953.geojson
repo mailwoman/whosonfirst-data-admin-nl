@@ -9,6 +9,19 @@
     "geom:bbox":"4.676304,51.710813,5.142714,51.828529",
     "geom:latitude":51.765637,
     "geom:longitude":4.945918,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"1959",
+    "gn:asciiname":"Altena",
+    "gn:country_code":"NL",
+    "gn:dem":-2,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12022128,
+    "gn:latitude":51.76564,
+    "gn:longitude":4.94592,
+    "gn:modification_date":"2019-01-19",
+    "gn:name":"Altena",
+    "gn:timezone":"Europe/Amsterdam",
     "iso:country":"NL",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
             "citation":"The union of the Who's On First localadmin records Aalburg (404474345), Werkendam (404474453), Woudrichem (404474457), which this unit was formed from. Wikidata, read on 2026-11-29: the item of each merged municipality states the municipalities it replaces (P1365). Altena and Dijk en Waard state their inception (P571). Meierijstad states none, and its three predecessors state their dissolution (P576) on 2016-12-31, so its date is the following day.",
             "property":"geometry",
             "url":"https://www.wikidata.org/wiki/Property:P1365"
+        },
+        {
+            "citation":"GeoNames row 12022128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12022128"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895094953,
-    "wof:lastmodified":1795925384,
+    "wof:lastmodified":1795933003,
     "wof:name":"Altena",
     "wof:parent_id":85687035,
     "wof:placetype":"localadmin",
