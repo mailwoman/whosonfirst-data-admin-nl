@@ -27,6 +27,23 @@
     "lbl:latitude":52.358957,
     "lbl:longitude":4.950877,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13696815: \"Amsterdam-Oost\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13696815"
+        },
+        {
+            "citation":"GeoNames row 13696815: \"Amsterdam-Oost\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/13696815"
+        },
+        {
+            "citation":"GeoNames row 13696815: \"Amsterdam East\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/13696815"
+        }
+    ],
     "mps:latitude":52.364321,
     "mps:longitude":4.951619,
     "mz:hierarchy_label":1,
@@ -53,6 +70,10 @@
     "name:nld_x_preferred":[
         "Oost"
     ],
+    "name:und_x_variant":[
+        "Amsterdam-Oost",
+        "Amsterdam East"
+    ],
     "reversegeo:latitude":52.364321,
     "reversegeo:longitude":4.951619,
     "src:geom":"amsgis",
@@ -65,7 +86,9 @@
         136253051
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":13696815
+    },
     "wof:country":"NL",
     "wof:geomhash":"f78e004d1cb4fd4b1183fde542ac4143",
     "wof:hierarchy":[
@@ -79,7 +102,7 @@
         }
     ],
     "wof:id":1158844281,
-    "wof:lastmodified":1566659885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oost",
     "wof:parent_id":101751893,
     "wof:placetype":"borough",

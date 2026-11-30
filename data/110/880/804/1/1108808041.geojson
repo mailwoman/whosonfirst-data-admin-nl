@@ -13,6 +13,13 @@
     "lbl:latitude":52.102853,
     "lbl:longitude":4.28818,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2747599: \"Scheveningen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2747599"
+        }
+    ],
     "mps:latitude":52.102853,
     "mps:longitude":4.28818,
     "mz:hierarchy_label":1,
@@ -125,7 +132,9 @@
         136253051
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":2747599
+    },
     "wof:country":"NL",
     "wof:geomhash":"4b6c2095d3c789c63c8cb594a53b0b48",
     "wof:hierarchy":[
@@ -139,7 +148,7 @@
         }
     ],
     "wof:id":1108808041,
-    "wof:lastmodified":1566657611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Scheveningen",
     "wof:parent_id":101752763,
     "wof:placetype":"borough",

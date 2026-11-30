@@ -26,6 +26,28 @@
     "lbl:latitude":52.372455,
     "lbl:longitude":4.90174,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1158844219 name=Lastage language=deu privateuse=preferred: \"Lastage is a separate neighbourhood held by record 1108804265; this record carries the same wd:id Q986054 and its names, so its German and French preferred names are another place's name.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1158844219 name=Lastage language=eng privateuse=variant: \"Lastage is a separate neighbourhood held by record 1108804265; this record carries the same wd:id Q986054 and its names, so its German and French preferred names are another place's name.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1158844219 name=Lastage language=fra privateuse=preferred: \"Lastage is a separate neighbourhood held by record 1108804265; this record carries the same wd:id Q986054 and its names, so its German and French preferred names are another place's name.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1158844219 name=Lastage language=nld privateuse=variant: \"Lastage is a separate neighbourhood held by record 1108804265; this record carries the same wd:id Q986054 and its names, so its German and French preferred names are another place's name.\"",
+            "property":"name:nld_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1158844219 name=\u0644\u0627\u0633\u0679\u0627\u06af\u06cc language=urd privateuse=preferred: \"Lastage is a separate neighbourhood held by record 1108804265; this record carries the same wd:id Q986054 and its names, so its German and French preferred names are another place's name.\"",
+            "property":"name:urd_x_preferred"
+        }
+    ],
     "mps:latitude":52.371594,
     "mps:longitude":4.901862,
     "mz:hierarchy_label":1,
@@ -34,17 +56,8 @@
     "mz:is_landuse_aoi":0,
     "mz:max_zoom":18.0,
     "mz:min_zoom":16.0,
-    "name:deu_x_preferred":[
-        "Lastage"
-    ],
     "name:eng_x_preferred":[
         "Nieuwmarkt"
-    ],
-    "name:eng_x_variant":[
-        "Lastage"
-    ],
-    "name:fra_x_preferred":[
-        "Lastage"
     ],
     "name:ita_x_preferred":[
         "Nieuwmarktbuurt"
@@ -53,11 +66,7 @@
         "Nieuwmarkt"
     ],
     "name:nld_x_variant":[
-        "Nieuwmarktbuurt",
-        "Lastage"
-    ],
-    "name:urd_x_preferred":[
-        "\u0644\u0627\u0633\u0679\u0627\u06af\u06cc"
+        "Nieuwmarktbuurt"
     ],
     "reversegeo:latitude":52.371594,
     "reversegeo:longitude":4.901862,
@@ -91,7 +100,7 @@
         }
     ],
     "wof:id":1158844219,
-    "wof:lastmodified":1566659883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nieuwmarkt",
     "wof:parent_id":1108802875,
     "wof:placetype":"microhood",
